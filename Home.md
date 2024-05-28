@@ -5,6 +5,24 @@
 - Try running the stack on the car
 - Attach the available
 
+## General Code Guidelines
+
+### Style Guidelines
+
+- Add TODO when a minor code smell is found, e.g. a hard-coded number that should be a parameter. (You are then welcome to fix them and propose the fixes in a pull request!).
+- Add docstrings to the code. To ease the setup in VSCode you can use the [Python Docstring Generator extension](https://marketplace.visualstudio.com/items?itemName=njpwerner.autodocstring).
+- Add comments expecially for the parts of the code that are not straightforward, or to explain why a certain approach was chosen.
+- In Python, use type-hinting for the parameters and the return values of the functions, when it's not obvious (e.g. init function and callback functions). 
+- Unused imports and variables should be removed.
+
+### Feature Branches
+- A feature starts from the dev branch into its own branch. From the master branch, you should only use branch hotfixes because the master branch should always be the stable version of your software.
+- When a feature branch is done, it should be merged into `name_dev` (in our case, `foxy_devel`), then at some point, you should branch your next release from `name_dev` (including some features) into a new 'release/*' branch, which will be merged into the master once it is stabilized and well tested.
+- Convert the task you're working on in our GitHub project to GitHub Issue. Then, associate your pull request or feature branch to that issue. 
+- To aid with workflow, it's best to include your name in your feature branch. For example, `raymond/vesc`
+
+
+
 ## Overview of`robocar` stack structure
 
 `basestation_launch`
