@@ -5,6 +5,19 @@
 - Try running the stack on the car
 - Attach the available
 
+## GitHub Project
+
+Go to our [GitHub Project Page](https://github.com/orgs/Triton-AI/projects/7/views/1) and take a look at the structure.
+
+1. Tasks are categorized into **iterations** that represent time frames. For example, `Spring Quarter Week 8-10`
+2. Priority: P0-P2
+3. Assignees: People working on the task.
+4. Estimate (Hrs): Write down the estimated hours so you have a general sense of how much time you need.
+5. Size: Your estimated size of that task
+
+> If you have yet to be assigned to a task, don't worry we will coordinate on that. Please contact Winston, Alexander, or Rebecca and tell us your preference for tasks.
+
+
 ## General Code Guidelines
 
 ### Style Guidelines
