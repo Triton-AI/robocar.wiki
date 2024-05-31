@@ -54,7 +54,7 @@ vcs import < my.repos
 
 ### Subpackages:
 
-`vesc_odom`: launch package. Its goal is to launch other packages. This is because the actual vesc package is in `external`
+`vesc_odom`: launch package. Its goal is to launch other packages. This is because the actual vesc package is in `external`. It will also control the priority of drive topics, which includes `teleop` and `drive` (autonomous)
 
 `sensors`: uses `livox-SDK2` and `[livox_ros_driver2](https://github.com/Livox-SDK/livox_ros_driver2)`
 
